@@ -25,7 +25,9 @@ Before attending this course, students should have taken or be familiar with the
 
 To install and configure R in Power BI.
 
-Use the Query Editor and Run Scripts. Use an external integrated development environment
+Use the Query Editor and Run Scripts. 
+
+Use an external integrated development environment
 
 To use R Packages in the Power BI Service.
 
@@ -33,10 +35,10 @@ The 3 ways of using R in Power BI: R-powered Custom Visuals, R Visuals, and R Sc
 
 # Course Outline
 
-Configure R in Power BI
-Installing R
-Using R in Query Editor
-Running R Scripts
+##  Configure R in Power BI
+* Installing R
+* Using R in Query Editor
+* Running R Scripts
 
 Using an External R IDE
 Enable the External IDE
